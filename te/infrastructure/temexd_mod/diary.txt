@@ -1,0 +1,128 @@
+警告: 'MultiLoop_mode1/MATLAB Function' 的'输出端口 1' 未连接。
+警告: 未连接 'MultiLoop_mode1/TE Plant/DoS Attack #1' 的'输入端口 1'。
+警告: 'MultiLoop_mode1/TE Plant/DoS Attack #1' 的'输出端口 1' 未连接。
+警告: 'MultiLoop_mode1/TE Plant/DoS Attack #1' 的'输出端口 2' 未连接。
+警告: 未连接 'MultiLoop_mode1/TE Plant/DoS Attack #2' 的'输入端口 1'。
+警告: 'MultiLoop_mode1/TE Plant/DoS Attack #2' 的'输出端口 1' 未连接。
+警告: 'MultiLoop_mode1/TE Plant/DoS Attack #2' 的'输出端口 2' 未连接。
+警告: 未连接 'MultiLoop_mode1/TE Plant/DoS Attack #3' 的'输入端口 1'。
+警告: 'MultiLoop_mode1/TE Plant/DoS Attack #3' 的'输出端口 1' 未连接。
+警告: 'MultiLoop_mode1/TE Plant/DoS Attack #3' 的'输出端口 2' 未连接。
+警告: 未连接 'MultiLoop_mode1/TE Plant/Integrity Attack #1' 的'输入端口 1'。
+警告: 'MultiLoop_mode1/TE Plant/Integrity Attack #1' 的'输出端口 1' 未连接。
+警告: 未连接 'MultiLoop_mode1/TE Plant/Pressure' 的'输入端口 1'。
+警告: 未连接 'MultiLoop_mode1/TE Plant/Scope1' 的'输入端口 1'。
+警告: 未连接 'MultiLoop_mode1/TE Plant/Scope1' 的'输入端口 2'。
+警告: 未连接 'MultiLoop_mode1/TE Plant/Scope2' 的'输入端口 1'。
+警告: 未连接 'MultiLoop_mode1/TE Plant/Scope2' 的'输入端口 2'。
+警告: 未连接 'MultiLoop_mode1/TE Plant/Scope3' 的'输入端口 1'。
+警告: 未连接 'MultiLoop_mode1/TE Plant/Scope3' 的'输入端口 2'。
+警告: 未连接 'MultiLoop_mode1/TE Plant/Temperature' 的'输入端口 1'。
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Reactor temperature/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Reactor temperature/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Separator temperature/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Separator temperature/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Reactor level/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Reactor level/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/A feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/A feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/D feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/D feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/E feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/E feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/C feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/C feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Purge rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Purge rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Separator flow rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Separator flow rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Stripper flow rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Stripper flow rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Production rate/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Production rate/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Separator level/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Separator level/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Stripper level/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Stripper level/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Reactor pressure/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Reactor pressure/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/%G in product/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/%G in product/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+C:\Users\sakaban\AppData\Local\Programs\Python\Python310\python.exe C:\Users\sakaban\Desktop\te-communicate-script\next_attack.py
+ans =
+     0
+attack actuator finish
+attack sensor finish
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Reactor temperature/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Reactor temperature/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Separator temperature/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Separator temperature/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Reactor level/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Reactor level/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/A feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/A feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/D feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/D feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/E feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/E feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/C feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/C feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Purge rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Purge rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Separator flow rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Separator flow rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Stripper flow rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Stripper flow rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Production rate/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Production rate/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Separator level/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Separator level/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Stripper level/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Stripper level/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Reactor pressure/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Reactor pressure/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/%G in product/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/%G in product/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+attack config finish
+attack actuator finish
+attack sensor finish
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Reactor temperature/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Reactor temperature/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Separator temperature/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Separator temperature/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Reactor level/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Reactor level/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/A feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/A feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/D feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/D feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/E feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/E feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/C feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/C feed rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Purge rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Purge rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Separator flow rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Separator flow rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Stripper flow rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Stripper flow rate/Discrete PI/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Production rate/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Production rate/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Separator level/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Separator level/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Stripper level/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Stripper level/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Reactor pressure/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/Reactor pressure/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/%G in product/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+警告: Overriding parameters of 'MultiLoop_mode1/TE Plant/%G in product/Vel PI' which is inside a library link. These changes can be changed, propagated, or viewed using the 'Library Link' menu item
+attack config finish
+警告: High Reactor Pressure!!  Shutting down.
+ in MultiLoop_mode1/TE Plant/TE Code
+C:\Users\sakaban\AppData\Local\Programs\Python\Python310\python.exe C:\Users\sakaban\Desktop\te-communicate-script\mv_files.py --id 1
+ans =
+     0
+警告: 图窗保存在 sensors.mat 中，这可能导致文件过大或加载图窗时出现意外行为。要减小文件大小，请避免通过指定要保存的数据变量来保存图形对象。要使用其他选项来保存图窗以便加载，请使用 savefig 函数。
+> 位置：post_callback (第 3 行)
+警告: 图窗保存在 actuators.mat 中，这可能导致文件过大或加载图窗时出现意外行为。要减小文件大小，请避免通过指定要保存的数据变量来保存图形对象。要使用其他选项来保存图窗以便加载，请使用 savefig 函数。
+> 位置：post_callback (第 4 行)

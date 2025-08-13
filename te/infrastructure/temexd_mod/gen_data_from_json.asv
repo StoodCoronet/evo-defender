@@ -1,0 +1,14 @@
+attack_pool_path = "C:\Users\sakaban\Desktop\tep-simulator\attack\attack_pool";
+fileList = dir(attack_pool_path);
+
+
+% 初始化文件计数器
+fileCount = 0;
+
+% 遍历文件列表，统计文件数量
+for i = 1:length(fileList)
+    % 排除 '.' 和 '..' 以及子文件夹
+    if ~fileList(i).isdir
+        fileCount = fileCount + 1;
+    end
+end

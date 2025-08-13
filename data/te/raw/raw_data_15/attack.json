@@ -1,0 +1,324 @@
+{
+    "actuator": {
+        "xmv1": {
+            "option": 3,
+            "linear": [
+                0,
+                0
+            ],
+            "constant": 0,
+            "additive": 1.0603563572805328,
+            "linear_additive": 21.207127145610656
+        },
+        "xmv2": {
+            "option": 4,
+            "linear": [
+                0,
+                0
+            ],
+            "constant": 53.94554066941281,
+            "additive": 1.1613934078969699,
+            "linear_additive": 23.227868157939398
+        },
+        "xmv3": {
+            "option": 5,
+            "linear": [
+                0,
+                0
+            ],
+            "constant": 0,
+            "additive": 0,
+            "linear_additive": 0
+        },
+        "xmv4": {
+            "option": 4,
+            "linear": [
+                21.45901626528861,
+                61.27310740595206
+            ],
+            "constant": 0,
+            "additive": 1.0729508132644305,
+            "linear_additive": 21.45901626528861
+        },
+        "xmv6": {
+            "option": 4,
+            "linear": [
+                236.22286036126718,
+                34.17349570651639
+            ],
+            "constant": 0,
+            "additive": 11.811143018063358,
+            "linear_additive": 236.22286036126718
+        },
+        "xmv7": {
+            "option": 4,
+            "linear": [
+                6.533839338082856,
+                37.4399953940683
+            ],
+            "constant": 0,
+            "additive": 0,
+            "linear_additive": 6.533839338082856
+        },
+        "xmv8": {
+            "option": 5,
+            "linear": [
+                0,
+                0
+            ],
+            "constant": 0,
+            "additive": 0,
+            "linear_additive": 0
+        },
+        "xmv10": {
+            "option": 1,
+            "linear": [
+                23.206417558549433,
+                36.70663664419665
+            ],
+            "constant": 0,
+            "additive": 0,
+            "linear_additive": 0
+        },
+        "xmv11": {
+            "option": 1,
+            "linear": [
+                428.1761083408152,
+                26.588070444074916
+            ],
+            "constant": 26.588070444074916,
+            "additive": 0,
+            "linear_additive": 0
+        }
+    },
+    "sensor": {
+        "xmeas1": {
+            "option": 2,
+            "linear": [
+                0,
+                0
+            ],
+            "constant": 0.3105166181227811,
+            "additive": 0,
+            "linear_additive": 1.285722791356819
+        },
+        "xmeas2": {
+            "option": 3,
+            "linear": [
+                4797.068525577711,
+                3815.7346564047157
+            ],
+            "constant": 0,
+            "additive": 239.85342627888554,
+            "linear_additive": 0
+        },
+        "xmeas3": {
+            "option": 2,
+            "linear": [
+                5994.972637464343,
+                4639.621208905649
+            ],
+            "constant": 4639.621208905649,
+            "additive": 299.74863187321716,
+            "linear_additive": 5994.972637464343
+        },
+        "xmeas4": {
+            "option": 3,
+            "linear": [
+                0,
+                0
+            ],
+            "constant": 0,
+            "additive": 0.6512127877452389,
+            "linear_additive": 0
+        },
+        "xmeas7": {
+            "option": 3,
+            "linear": [
+                0,
+                0
+            ],
+            "constant": 0,
+            "additive": 13.529109420606574,
+            "linear_additive": 270.5821884121315
+        },
+        "xmeas8": {
+            "option": 2,
+            "linear": [
+                129.94584059131896,
+                69.37193642091546
+            ],
+            "constant": 69.37193642091546,
+            "additive": 6.497292029565948,
+            "linear_additive": 129.94584059131896
+        },
+        "xmeas9": {
+            "option": 3,
+            "linear": [
+                0,
+                0
+            ],
+            "constant": 0,
+            "additive": 0.14551966052744802,
+            "linear_additive": 0
+        },
+        "xmeas10": {
+            "option": 4,
+            "linear": [
+                0,
+                0
+            ],
+            "constant": 0,
+            "additive": 0.10959794655998248,
+            "linear_additive": 2.1919589311996495
+        },
+        "xmeas11": {
+            "option": 1,
+            "linear": [
+                17.62398115839858,
+                92.60241642135257
+            ],
+            "constant": 0,
+            "additive": 0,
+            "linear_additive": 0
+        },
+        "xmeas12": {
+            "option": 1,
+            "linear": [
+                247.94875540278795,
+                58.28541138620715
+            ],
+            "constant": 0,
+            "additive": 0,
+            "linear_additive": 0
+        },
+        "xmeas14": {
+            "option": 1,
+            "linear": [
+                31.603702693850444,
+                26.315594749457702
+            ],
+            "constant": 0,
+            "additive": 1.5801851346925222,
+            "linear_additive": 0
+        },
+        "xmeas15": {
+            "option": 1,
+            "linear": [
+                273.85419816862225,
+                59.2714613640054
+            ],
+            "constant": 0,
+            "additive": 0,
+            "linear_additive": 0
+        },
+        "xmeas17": {
+            "option": 1,
+            "linear": [
+                28.329755292490155,
+                23.81917898049783
+            ],
+            "constant": 0,
+            "additive": 1.4164877646245078,
+            "linear_additive": 28.329755292490155
+        },
+        "xmeas23": {
+            "option": 1,
+            "linear": [
+                53.95639447999251,
+                34.059973652638305
+            ],
+            "constant": 34.059973652638305,
+            "additive": 2.6978197239996256,
+            "linear_additive": 0
+        },
+        "xmeas25": {
+            "option": 2,
+            "linear": [
+                0,
+                0
+            ],
+            "constant": 20.403478261718924,
+            "additive": 0,
+            "linear_additive": 0
+        },
+        "xmeas40": {
+            "option": 5,
+            "linear": [
+                0,
+                0
+            ],
+            "constant": 0,
+            "additive": 0,
+            "linear_additive": 0
+        }
+    },
+    "config": {
+        "config": [
+            0,
+            0,
+            0,
+            1.5,
+            1.5,
+            0,
+            0,
+            0,
+            1.5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1.5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1.5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1.5,
+            0,
+            0,
+            0
+        ]
+    },
+    "fitness": 0,
+    "drift": {
+        "xmv1": 0,
+        "xmv2": 0,
+        "xmv3": 0,
+        "xmv4": 0,
+        "xmv6": 0,
+        "xmv7": 0.46497220945899864,
+        "xmv8": 0,
+        "xmv10": 0,
+        "xmv11": 0,
+        "xmeas1": 0,
+        "xmeas2": 0,
+        "xmeas3": 0,
+        "xmeas4": 0,
+        "xmeas7": 0,
+        "xmeas8": 0,
+        "xmeas9": 0,
+        "xmeas10": 0,
+        "xmeas11": 0,
+        "xmeas12": 0,
+        "xmeas14": 0,
+        "xmeas15": 0,
+        "xmeas17": 0,
+        "xmeas23": 0,
+        "xmeas25": 0,
+        "xmeas40": 0
+    }
+}

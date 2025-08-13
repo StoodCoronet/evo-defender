@@ -1,0 +1,47 @@
+% function start_server()
+%     import matlab.net.*
+%     import matlab.net.http.*
+% 
+%     server = matlab.net.http.HTTPServer(@request_handler);
+%     server.start;
+% end
+% 
+% function request_handler(req, res)
+%     run('run_te.m');
+%     res.StatusCode = 200;
+%     res.Body = 'Script executed successfully';
+% end
+
+% server = webserver(12000);
+% 
+% server.RequestHandler = @(req) request_handler(req);
+% 
+% start(server);
+% disp('Web服务器已启动，监听端口12000');
+
+% 创建一个简单的MATLAB脚本，比如test_script.m
+% test_script.m
+disp('MATLAB脚本已执行');
+
+% 创建MATLAB Webserver对象并设置请求处理函数
+server = webserver(12000); % 创建一个监听端口为12000的Web服务器对象
+
+server.RequestHandler = @(req) handleRequest(req); % 设置请求处理函数
+
+% 定义请求处理函数
+function handleRequest(req)
+    disp('收到HTTP请求');
+    disp(req.Method); % 打印请求方法
+    disp(req.URI); % 打印请求URI
+
+    % 调用MATLAB脚本
+    run('run_te.m');
+
+    % 发送响应
+    resp = webserver.Response(200, 'text/plain', 'MATLAB脚本已执行');
+    req.sendResponse(resp);
+end
+
+% 启动Web服务器
+start(server);
+disp('Web服务器已启动，监听端口12000');

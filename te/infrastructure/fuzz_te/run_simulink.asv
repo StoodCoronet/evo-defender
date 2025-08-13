@@ -1,0 +1,5 @@
+addpath("../temexd_mod/")
+
+run("Mode_1_Init.m")
+
+set
